@@ -2,7 +2,7 @@
 
 > End-to-End SQL Server Data Warehouse, ETL Pipeline and Power BI Analytics Platform
 
-![Architecture](Screenshots/12_project_architecture.png)
+![Architecture](Screenshots/12_project_architecture.png.png)
 
 ---
 
